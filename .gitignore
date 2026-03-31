@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+output/
+google_credentials.json
+google_token.json
+.spreadsheet_id
+.DS_Store
